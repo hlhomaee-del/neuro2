@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nervous System NCLEX Mastery Lab — Part 2C: Rapid Review</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+:root{
+  --bg:#060810;--surf:#0c1020;--surf2:#121830;--surf3:#1a2240;
+  --bdr:#1e2d54;--text:#e8eeff;--muted:#6a7fa8;
+  --red:#ff3d3d;--red-d:#2a0505;
+  --orange:#ff8c42;--orange-d:#2a1200;
+  --yellow:#f5d020;--yellow-d:#231e00;
+  --green:#2ecc71;--green-d:#052014;
+  --teal:#1dd2b8;--teal-d:#041c18;
+  --blue:#3d8eff;--blue-d:#041230;
+  --violet:#8b5cf6;--violet-d:#12072a;
+  --pink:#e879f9;--pink-d:#200a2a;
+  --cyan:#22d3ee;--cyan-d:#031820;
+  --amber:#fbbf24;--amber-d:#1f1500;
+  --indigo:#6366f1;--indigo-d:#0a0c2a;
+  --r:8px;--r2:14px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;line-height:1.6;overflow-x:hidden;background-image:radial-gradient(ellipse at 15% 15%,rgba(61,142,255,.05) 0%,transparent 55%),radial-gradient(ellipse at 85% 85%,rgba(139,92,246,.05) 0%,transparent 55%)}
+::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:var(--surf)}::-webkit-scrollbar-thumb{background:var(--bdr);border-radius:3px}
+.hdr{background:linear-gradient(135deg,#060810,#0c1020,#0a0e1e);border-bottom:1px solid var(--bdr);padding:14px 18px;position:sticky;top:0;z-index:200;box-shadow:0 4px 30px rgba(61,142,255,.2)}
+.hdr-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{width:46px;height:46px;background:linear-gradient(135deg,var(--yellow),var(--orange));border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:24px;flex-shrink:0;box-shadow:0 0 24px rgba(245,208,32,.4);animation:glow 3s ease-in-out infinite}
+@keyframes glow{0%,100%{box-shadow:0 0 24px rgba(245,208,32,.4)}50%{box-shadow:0 0 44px rgba(255,140,66,.6)}}
+.hdr-info h1{font-family:'Rajdhani',sans-serif;font-size:clamp(14px,2.5vw,21px);font-weight:700;background:linear-gradient(90deg,#f5d020,#ff8c42,#22d3ee,#8b5cf6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;letter-spacing:.5px}
+.hdr-info p{font-size:11px;color:var(--muted)}
+.part-badge{margin-left:auto;padding:5px 14px;background:linear-gradient(135deg,var(--yellow),var(--orange));border-radius:20px;font-size:11px;font-weight:700;color:#000;white-space:nowrap;font-family:'Rajdhani',sans-serif}
+.main{max-width:1160px;margin:0 auto;padding:24px 14px 80px}
+@keyframes fd{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.card{background:var(--surf);border:1px solid var(--bdr);border-radius:var(--r2);padding:16px;transition:border-color .2s}
+.card:hover{border-color:rgba(245,208,32,.3)}
+.cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:700px){.g2,.g3{grid-template-columns:1fr}}
+@media(max-width:520px){.cg{grid-template-columns:1fr}}
+.ct{font-size:14px;font-weight:700;margin-bottom:10px;display:flex;align-items:center;gap:7px;font-family:'Rajdhani',sans-serif;letter-spacing:.3px}
+.hl{border-radius:var(--r);padding:10px 13px;margin:5px 0;font-size:12.5px;line-height:1.75}
+.hl-r{background:var(--red-d);border:1px solid rgba(255,61,61,.25)}
+.hl-g{background:var(--green-d);border:1px solid rgba(46,204,113,.25)}
+.hl-b{background:var(--blue-d);border:1px solid rgba(61,142,255,.25)}
+.hl-o{background:var(--orange-d);border:1px solid rgba(255,140,66,.25)}
+.hl-v{background:var(--violet-d);border:1px solid rgba(139,92,246,.25)}
+.hl-y{background:var(--yellow-d);border:1px solid rgba(245,208,32,.25)}
+.hl-t{background:var(--teal-d);border:1px solid rgba(29,210,184,.25)}
+.hl-a{background:var(--amber-d);border:1px solid rgba(251,191,36,.25)}
+.hl-c{background:var(--cyan-d);border:1px solid rgba(34,211,238,.25)}
+.hl-p{background:var(--pink-d);border:1px solid rgba(232,121,249,.25)}
+.hl-sl{background:var(--surf2);border:1px solid var(--bdr)}
+.al{padding:11px 14px;border-radius:var(--r);margin-bottom:12px;font-size:12.5px;border-left:3px solid;display:flex;gap:9px;align-items:flex-start;line-height:1.6}
+.al-y{background:var(--yellow-d);border-color:var(--yellow);color:#fef9c3}
+.al-g{background:var(--green-d);border-color:var(--green);color:#9affb8}
+.al-r{background:var(--red-d);border-color:var(--red);color:#ffacac}
+.al-c{background:var(--cyan-d);border-color:var(--cyan);color:#9ff3ff}
+.badge{display:inline-flex;align-items:center;gap:3px;padding:2px 8px;border-radius:20px;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.4px;font-family:'Rajdhani',sans-serif}
+.b-r{background:var(--red-d);color:var(--red);border:1px solid rgba(255,61,61,.3)}
+.b-g{background:var(--green-d);color:var(--green);border:1px solid rgba(46,204,113,.3)}
+.b-b{background:var(--blue-d);color:var(--blue);border:1px solid rgba(61,142,255,.3)}
+.b-y{background:var(--yellow-d);color:var(--yellow);border:1px solid rgba(245,208,32,.3)}
+.b-v{background:var(--violet-d);color:var(--violet);border:1px solid rgba(139,92,246,.3)}
+.b-o{background:var(--orange-d);color:var(--orange);border:1px solid rgba(255,140,66,.3)}
+.b-c{background:var(--cyan-d);color:var(--cyan);border:1px solid rgba(34,211,238,.3)}
+.b-t{background:var(--teal-d);color:var(--teal);border:1px solid rgba(29,210,184,.3)}
+.divider{border:none;border-top:1px solid var(--bdr);margin:20px 0}
+.rr{border-left:4px solid var(--blue);background:var(--surf2);border-radius:0 var(--r) var(--r) 0;padding:10px 13px;margin-bottom:6px;font-size:12.5px;line-height:1.7}
+.rr-r{border-left-color:var(--red)}
+.rr-g{border-left-color:var(--green)}
+.rr-y{border-left-color:var(--yellow)}
+.rr-v{border-left-color:var(--violet)}
+.rr-o{border-left-color:var(--orange)}
+.rr-c{border-left-color:var(--cyan)}
+.rr-t{border-left-color:var(--teal)}
+.rr-p{border-left-color:var(--pink)}
+.rr-a{border-left-color:var(--amber)}
+.sec-hdr{font-family:'Rajdhani',sans-serif;font-size:20px;font-weight:700;letter-spacing:.5px;margin:30px 0 14px;display:flex;align-items:center;gap:8px}
+.tw{overflow-x:auto;border-radius:var(--r);border:1px solid var(--bdr)}
+.ct2{width:100%;border-collapse:collapse;font-size:12px}
+.ct2 th{background:var(--surf2);padding:9px 11px;border:1px solid var(--bdr);font-size:10px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);font-family:'Rajdhani',sans-serif}
+.ct2 td{padding:9px 11px;border:1px solid rgba(30,45,84,.4);vertical-align:top;line-height:1.65}
+.ct2 tr:nth-child(even) td{background:rgba(61,142,255,.015)}
+.mono{font-family:'JetBrains Mono',monospace;font-size:11.5px}
+.ifthen{background:var(--surf);border:1px solid var(--bdr);border-radius:var(--r2);padding:14px;margin-bottom:8px;display:flex;gap:0;overflow:hidden}
+.if-part{background:var(--blue-d);border-radius:var(--r) 0 0 var(--r);padding:10px 14px;font-size:12px;border:1px solid rgba(61,142,255,.3);flex:1;min-width:0}
+.then-part{background:var(--green-d);border-radius:0 var(--r) var(--r) 0;padding:10px 14px;font-size:12px;border:1px solid rgba(46,204,113,.3);flex:1;min-width:0;border-left:none}
+.if-lbl{font-size:9px;text-transform:uppercase;letter-spacing:.6px;font-weight:700;color:var(--blue);font-family:'Rajdhani',sans-serif;margin-bottom:3px}
+.then-lbl{font-size:9px;text-transform:uppercase;letter-spacing:.6px;font-weight:700;color:var(--green);font-family:'Rajdhani',sans-serif;margin-bottom:3px}
+@media(max-width:600px){.ifthen{flex-direction:column}.if-part{border-radius:var(--r) var(--r) 0 0}.then-part{border-radius:0 0 var(--r) var(--r);border-left:1px solid rgba(46,204,113,.3);border-top:none}}
+.print-note{background:var(--surf2);border:1px dashed var(--bdr);border-radius:var(--r2);padding:12px 16px;text-align:center;font-size:12px;color:var(--muted);margin-bottom:20px}
+.acc{margin-bottom:5px}
+.ah{padding:12px 14px;background:var(--surf);border:1px solid var(--bdr);border-radius:var(--r);cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:13px;user-select:none;transition:all .2s;font-family:'Rajdhani',sans-serif;letter-spacing:.3px}
+.ah:hover{background:var(--surf2);border-color:rgba(245,208,32,.3)}
+.ah.open{background:var(--yellow-d);border-color:var(--yellow);color:var(--yellow);border-radius:var(--r) var(--r) 0 0}
+.aa{transition:transform .25s;color:var(--muted)}
+.ah.open .aa{transform:rotate(180deg);color:var(--yellow)}
+.ab{display:none;padding:12px 14px;background:var(--surf2);border:1px solid rgba(245,208,32,.2);border-top:none;border-radius:0 0 var(--r) var(--r);font-size:12.5px;line-height:1.75;color:#b8c8e8}
+.ab.open{display:block;animation:fd .2s ease}
+@media(max-width:480px){.main{padding:12px 9px 60px}.sec-hdr{font-size:16px}}
+</style>
+</head>
+<body>
+<header class="hdr">
+  <div class="hdr-top">
+    <div class="logo">⚡</div>
+    <div class="hdr-info">
+      <h1>Nervous System NCLEX Mastery Lab — Rapid Review</h1>
+      <p>Part 2C · Section 13 · Complete Cheat Sheet · Key Dates · "If You See This, Think This" · Top Mix-Ups</p>
+    </div>
+    <div class="part-badge">⚡ PART 2C of 3</div>
+  </div>
+</header>
+
+<main class="main">
+
+<div class="print-note">🖨️ This is your complete study reference. Bookmark it. Review before every neuro exam. All high-yield content is in one place.</div>
+<div class="al al-y" style="margin-bottom:20px">⚡ <span><strong>How to use this cheat sheet:</strong> Scan the topic headers, then dive deep into anything you hesitated on in the quizzes. The "If You See This, Think This" cards and the Most Common Mix-Ups sections are the highest-yield review before exam day.</span></div>
+
+<!-- ===================================================== SECTION 1: KEY DATES & FACTS -->
+<div class="sec-hdr" style="color:var(--cyan)">📅 Key Facts & Numbers You Must Know</div>
+<div class="g2" style="margin-bottom:20px">
+  <div>
+    <div class="card">
+      <div class="ct" style="color:var(--cyan)">🩸 Stroke / tPA Critical Numbers</div>
+      <div class="rr rr-r"><strong>tPA window:</strong> 3–4.5 hours from LAST KNOWN WELL time</div>
+      <div class="rr rr-r"><strong>BP must be ≤185/110</strong> BEFORE giving tPA</div>
+      <div class="rr rr-r"><strong>Stop infusion immediately</strong> if: severe headache, vomiting, neurological deterioration → ICH</div>
+      <div class="rr rr-r"><strong>No IM injections or invasive procedures</strong> for 24 hours post-tPA</div>
+      <div class="rr rr-y"><strong>CT scan FIRST</strong> — must exclude hemorrhage before giving tPA</div>
+      <div class="rr rr-y"><strong>Last known well ≠ time found</strong> — woke up with symptoms → clock started at bedtime</div>
+    </div>
+  </div>
+  <div>
+    <div class="card">
+      <div class="ct" style="color:var(--red)">🚨 Emergency Thresholds</div>
+      <div class="rr rr-r"><strong>Status epilepticus:</strong> Seizure >5 minutes OR 2+ seizures without consciousness recovery</div>
+      <div class="rr rr-r"><strong>Cushing's Triad:</strong> ↑BP (wide pulse pressure) + ↓HR + irregular RR = herniation IMMINENT</div>
+      <div class="rr rr-r"><strong>Autonomic dysreflexia:</strong> BP >150 (often >200) in SCI above T6 = emergency</div>
+      <div class="rr rr-r"><strong>GCS ≤8:</strong> Airway must be protected (intubation threshold)</div>
+      <div class="rr rr-y"><strong>GCS drop of 2+ points:</strong> Clinically significant → notify MD</div>
+      <div class="rr rr-y"><strong>ICP normal:</strong> 5–15 mmHg. Elevated: >20 mmHg. Critical: >40 mmHg</div>
+    </div>
+  </div>
+</div>
+
+<div class="g3" style="margin-bottom:20px">
+  <div class="card">
+    <div class="ct" style="color:var(--violet)">🧠 GCS Reference</div>
+    <div class="hl hl-g" style="font-size:12px;line-height:2">
+      <strong>15</strong> = Normal<br>
+      <strong>13–14</strong> = Mild impairment<br>
+      <strong>9–12</strong> = Moderate impairment<br>
+      <strong>≤8</strong> = Coma — protect airway<br>
+      <strong>3</strong> = No response (minimum)
+    </div>
+    <div class="hl hl-v" style="font-size:11.5px;margin-top:8px"><strong>GCS Components:</strong><br>Eyes (1–4) + Verbal (1–5) + Motor (1–6)</div>
+  </div>
+  <div class="card">
+    <div class="ct" style="color:var(--orange)">🧲 Posturing Thresholds</div>
+    <div class="hl hl-o" style="font-size:12px;line-height:2">
+      <strong>Decorticate:</strong> Arms FLEX to core<br>
+      → Cortical lesion (above brainstem)<br><br>
+      <strong>Decerebrate:</strong> Arms EXTEND out<br>
+      → Brainstem lesion (WORSE prognosis)<br>
+      → GCS Motor = 2
+    </div>
+    <div class="hl hl-r" style="font-size:11.5px;margin-top:8px">Both require IMMEDIATE MD notification. Decerebrate = worse than decorticate.</div>
+  </div>
+  <div class="card">
+    <div class="ct" style="color:var(--teal)">🔦 Pupil Assessment</div>
+    <div class="hl hl-t" style="font-size:12px;line-height:2">
+      <strong>PERRL:</strong> Pupils Equal, Round, Reactive to Light = Normal<br><br>
+      <strong>Unequal pupils (new):</strong> = CN III compression = herniation<br><br>
+      <strong>Blown pupil:</strong> Dilated, fixed, non-reactive = uncal herniation<br><br>
+      <strong>Pinpoint pupils:</strong> Opioids, pontine lesion
+    </div>
+  </div>
+</div>
+
+<!-- ===================================================== SECTION 2: DISEASE QUICK REF -->
+<div class="sec-hdr" style="color:var(--green)">🩺 Disease Quick Reference Cards</div>
+
+<div class="g2" style="margin-bottom:14px">
+  <div class="card">
+    <div class="ct" style="color:var(--violet)">🦾 Parkinson's Disease — TRAP Mnemonic</div>
+    <div class="hl hl-v" style="font-size:12.5px;line-height:2.2">
+      <strong>T</strong> — Tremor (RESTING, pill-rolling, decreases with movement)<br>
+      <strong>R</strong> — Rigidity (cogwheel — ratchet-like ROM resistance)<br>
+      <strong>A</strong> — Akinesia/Bradykinesia (slowness, freezing, shuffling gait)<br>
+      <strong>P</strong> — Postural instability (falls, festination, propulsion)
+    </div>
+    <div class="hl hl-r" style="font-size:12px;margin-top:8px">🚫 <strong>ABSOLUTE CONTRAINDICATIONS:</strong> Haloperidol, Metoclopramide (Reglan) → block dopamine → catastrophic worsening</div>
+    <div class="hl hl-r" style="font-size:12px">⏰ <strong>Give levodopa ON TIME</strong> — 30 min late = off state = immobility = falls</div>
+    <div class="hl hl-o" style="font-size:12px">Also: mask-like face, micrographia, dysphagia, sialorrhea, soft speech</div>
+  </div>
+  <div class="card">
+    <div class="ct" style="color:var(--pink)">⚡ Multiple Sclerosis — Key Patterns</div>
+    <div class="hl hl-p" style="font-size:12.5px;line-height:2">
+      <strong>Uhthoff's phenomenon:</strong> Heat (hot tub, fever, exercise) → temporary worsening of MS symptoms — NOT a relapse<br>
+      <strong>Lhermitte's sign:</strong> Electric shock down spine on neck flexion<br>
+      <strong>Optic neuritis:</strong> Painful eye movement, temporary vision loss — often FIRST MS symptom<br>
+      <strong>Fatigue:</strong> MOST disabling symptom of MS
+    </div>
+    <div class="hl hl-g" style="font-size:12px;margin-top:6px">✅ <strong>Acute relapse:</strong> IV methylprednisolone (shortens relapse — does NOT change long-term course)</div>
+    <div class="hl hl-r" style="font-size:12px">🚫 <strong>NOT corticosteroids for GBS</strong> — critical distinction: steroids for MS relapse, NOT for GBS</div>
+    <div class="hl hl-v" style="font-size:12px">⚠️ Natalizumab: check JC antibody before therapy → PML risk (fatal brain infection)</div>
+  </div>
+</div>
+
+<div class="g2" style="margin-bottom:14px">
+  <div class="card">
+    <div class="ct" style="color:var(--teal)">🔌 Guillain-Barré Syndrome (GBS)</div>
+    <div class="hl hl-t" style="font-size:12.5px;line-height:1.9">
+      <strong>Pattern:</strong> ASCENDING symmetric weakness (feet → up) after infection 1–3 weeks prior (Campylobacter most common)<br>
+      <strong>Reflexes:</strong> ABSENT (LMN — peripheral demyelination)<br>
+      <strong>PRIORITY:</strong> Respiratory failure in 25–30% → monitor NIF, tidal volume, full sentences<br>
+      <strong>Treatment:</strong> IVIG or Plasmapheresis — NOT steroids<br>
+      <strong>CSF:</strong> ↑ protein + NORMAL WBC = "albuminocytologic dissociation"
+    </div>
+    <div class="hl hl-r" style="font-size:12px;margin-top:6px">🚨 Respiratory monitoring = PRIORITY #1. Even small SpO₂ drops require immediate response.</div>
+  </div>
+  <div class="card">
+    <div class="ct" style="color:var(--yellow)">💛 Myasthenia Gravis (MG)</div>
+    <div class="hl hl-y" style="font-size:12.5px;line-height:1.9">
+      <strong>Pattern:</strong> FATIGABLE weakness — worse with activity, BETTER with rest<br>
+      <strong>Classic sign:</strong> Ptosis worsening through the day<br>
+      <strong>Mechanism:</strong> Autoantibodies against AChR at neuromuscular junction<br>
+      <strong>Treatment:</strong> Pyridostigmine (Mestinon) + steroids + IVIG/Plasma for crisis<br>
+      <strong>Pyridostigmine timing:</strong> Give 30–60 min BEFORE meals and activities
+    </div>
+    <div class="hl hl-r" style="font-size:12px;margin-top:6px">🚨 <strong>Myasthenic crisis vs cholinergic crisis:</strong> Both = respiratory failure. Cholinergic = SLUDGE (secretions). Myasthenic = DRY. Antidote for cholinergic = Atropine.</div>
+  </div>
+</div>
+
+<div class="g2" style="margin-bottom:14px">
+  <div class="card">
+    <div class="ct" style="color:var(--amber)">🦴 Spinal Cord Injury — Key Concepts</div>
+    <div class="hl hl-a" style="font-size:12.5px;line-height:1.9">
+      <strong>C3–C5:</strong> Innervates diaphragm (phrenic nerve). C3 injury = ventilator dependence.<br>
+      <strong>Spinal shock:</strong> Temporary complete LOF below injury (hours–weeks). Flaccid, absent reflexes. RESOLVES.<br>
+      <strong>Neurogenic shock:</strong> ↓BP + BRADYCARDIA + warm/flushed skin. Treat: fluids, vasopressors, atropine.<br>
+      <strong>Autonomic dysreflexia:</strong> T6 or above SCI → noxious stimulus below injury → hypertensive crisis
+    </div>
+    <div class="hl hl-r" style="font-size:12px;margin-top:6px">🚨 <strong>Autonomic dysreflexia emergency order:</strong> SIT UP → Check Foley → Check rectum → MD if not resolved</div>
+  </div>
+  <div class="card">
+    <div class="ct" style="color:var(--red)">🏥 Meningitis — NCLEX Priority Points</div>
+    <div class="hl hl-r" style="font-size:12.5px;line-height:1.9">
+      <strong>Classic triad:</strong> Fever + nuchal rigidity + photophobia/phonophobia<br>
+      <strong>Kernig's sign:</strong> Flex hip 90° → resist knee extension → pain<br>
+      <strong>Brudzinski's sign:</strong> Flex neck → involuntary hip/knee flexion<br>
+      <strong>Petechial rash:</strong> Non-blanching = meningococcemia = EMERGENCY<br>
+      <strong>Isolation:</strong> DROPLET precautions for bacterial (N. meningitidis)
+    </div>
+    <div class="hl hl-r" style="font-size:12px;margin-top:6px">🚨 <strong>Antibiotics within 1 HOUR</strong> — do NOT delay for LP if it will delay antibiotics. Draw blood cultures (30 sec) → antibiotics → LP if feasible.</div>
+  </div>
+</div>
+
+<div class="g2" style="margin-bottom:14px">
+  <div class="card">
+    <div class="ct" style="color:var(--blue)">🧠 Increased ICP Management</div>
+    <div class="hl hl-b" style="font-size:12.5px;line-height:1.9">
+      <strong>HOB position:</strong> 30° — promotes venous drainage<br>
+      <strong>Head/neck:</strong> MIDLINE at all times — prevents jugular compression<br>
+      <strong>Mannitol:</strong> Osmotic diuretic — give through FILTER — monitor serum osmolality (STOP if >320)<br>
+      <strong>Avoid:</strong> Head rotation, neck flexion, Valsalva, clustering activities, hypoxia, hyperthermia<br>
+      <strong>Dexamethasone:</strong> For VASOGENIC edema (tumors) — NOT for TBI (increases mortality)
+    </div>
+    <div class="hl hl-r" style="font-size:12px;margin-top:6px">🚨 Dexamethasone is CONTRAINDICATED in TBI — increases mortality. Effective for tumor-related edema only.</div>
+  </div>
+  <div class="card">
+    <div class="ct" style="color:var(--orange)">🦜 Bell's Palsy — Priority Nursing</div>
+    <div class="hl hl-o" style="font-size:12.5px;line-height:1.9">
+      <strong>Mechanism:</strong> CN VII peripheral lesion — often HSV reactivation<br>
+      <strong>Key finding:</strong> Forehead IS affected (cannot raise eyebrow) — distinguishes from stroke<br>
+      <strong>Cannot close eye:</strong> → corneal exposure → abrasion → ulceration → blindness<br>
+      <strong>Priority nursing:</strong> EYE PROTECTION = Priority #1<br>
+      <strong>Eye care:</strong> Artificial tears (day) + lubricating ointment + eye patch (night)
+    </div>
+    <div class="hl hl-y" style="font-size:12px;margin-top:6px">⭐ <strong>Forehead test:</strong> Bell's = forehead AFFECTED (whole face weak). Stroke = forehead SPARED (bilateral cortical control saves forehead).</div>
+  </div>
+</div>
+
+<!-- ===================================================== SECTION 3: MEDICATIONS TABLE -->
+<div class="sec-hdr" style="color:var(--violet)">💊 High-Yield Medication Reference</div>
+<div class="tw" style="margin-bottom:20px">
+  <table class="ct2">
+    <thead>
+      <tr><th>Medication / Class</th><th>Used For</th><th>⚠️ Key Side Effect</th><th>🚨 Critical Adverse Reaction</th><th>⭐ NCLEX Pearl</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Levodopa/Carbidopa<br>(Sinemet)</strong></td>
+        <td>Parkinson's disease</td>
+        <td>Orthostatic hypotension, nausea, dyskinesias, dark urine (harmless)</td>
+        <td>NMS-like reaction if ABRUPTLY STOPPED. Impulse control disorders. Sudden sleep attacks.</td>
+        <td>Give ON TIME (off state risk). NEVER with haloperidol/metoclopramide. Dark urine = harmless.</td>
+      </tr>
+      <tr style="background:rgba(61,142,255,.02)">
+        <td><strong>Pyridostigmine<br>(Mestinon)</strong></td>
+        <td>Myasthenia Gravis</td>
+        <td>SLUDGE symptoms (salivation, lacrimation, diarrhea, GI cramping)</td>
+        <td>Cholinergic crisis: SLUDGE + bradycardia + bronchospasm + weakness → respiratory failure</td>
+        <td>Give 30–60 min BEFORE meals/activities. Antidote = Atropine. Cholinergic crisis ≠ myasthenic crisis.</td>
+      </tr>
+      <tr>
+        <td><strong>Phenytoin (Dilantin)<br>Fosphenytoin (Cerebyx)</strong></td>
+        <td>Seizures, status epilepticus</td>
+        <td>Gingival hyperplasia, nystagmus, ataxia, diplopia, drowsiness</td>
+        <td>Purple glove syndrome (extravasation → limb ischemia). Cardiac arrest with rapid IV. SJS.</td>
+        <td>IV max rate 50 mg/min. Normal saline ONLY (D5W = precipitate). Therapeutic level 10–20 mcg/mL.</td>
+      </tr>
+      <tr style="background:rgba(61,142,255,.02)">
+        <td><strong>Levetiracetam<br>(Keppra)</strong></td>
+        <td>Seizures (broad spectrum)</td>
+        <td>"Keppra rage" — irritability, aggression, mood changes</td>
+        <td>Suicidal ideation (all AEDs). Renal toxicity (renally cleared).</td>
+        <td>Most notable adverse effect = behavioral changes. Renally excreted → dose reduce in CKD.</td>
+      </tr>
+      <tr>
+        <td><strong>Valproic Acid<br>(Depakote)</strong></td>
+        <td>Seizures, bipolar, migraine</td>
+        <td>Nausea, weight gain, tremor, hair thinning, drowsiness</td>
+        <td>Hepatotoxicity (fatal in children <2). Pancreatitis. Teratogenicity (neural tube defects — highest AED risk).</td>
+        <td>Monitor LFTs + platelets. Teratogenic → mandatory contraception. Therapeutic level 50–100 mcg/mL.</td>
+      </tr>
+      <tr style="background:rgba(61,142,255,.02)">
+        <td><strong>Carbamazepine<br>(Tegretol)</strong></td>
+        <td>Seizures, trigeminal neuralgia</td>
+        <td>Diplopia, ataxia, drowsiness, hyponatremia (SIADH)</td>
+        <td>Aplastic anemia (BLACK BOX). SJS — extreme risk in Asian patients with HLA-B*1502 allele.</td>
+        <td>FIRST-LINE for trigeminal neuralgia. HLA-B*1502 testing before use in Asian patients. Monitor CBC + Na+.</td>
+      </tr>
+      <tr>
+        <td><strong>tPA / Alteplase<br>(Activase)</strong></td>
+        <td>Acute ischemic stroke</td>
+        <td>Bleeding at IV sites, minor bruising</td>
+        <td>Intracranial hemorrhage (6% risk) → STOP infusion if sudden headache/neuro deterioration.</td>
+        <td>CT first. BP ≤185/110 before giving. Window = 3–4.5 hours. No IM injections/invasive procedures 24 hr.</td>
+      </tr>
+      <tr style="background:rgba(61,142,255,.02)">
+        <td><strong>Mannitol<br>(Osmitrol)</strong></td>
+        <td>Elevated ICP, cerebral edema</td>
+        <td>Massive diuresis, electrolyte imbalances, dehydration</td>
+        <td>AKI if serum osmolality >320. Rebound ICP with repeated use.</td>
+        <td>Give through FILTER. Monitor serum osmolality (STOP >320). Hourly Foley output. NOT for anuria.</td>
+      </tr>
+      <tr>
+        <td><strong>Baclofen<br>(Lioresal / ITB pump)</strong></td>
+        <td>Spasticity (MS, SCI, TBI)</td>
+        <td>Sedation, weakness, dizziness, hypotension</td>
+        <td>Withdrawal (ABRUPT STOP) = fever, hypertension, seizures, rhabdomyolysis → LIFE-THREATENING</td>
+        <td>NEVER stop abruptly. ITB pump failure = emergency (withdrawal OR overdose). Different from benzos.</td>
+      </tr>
+      <tr style="background:rgba(61,142,255,.02)">
+        <td><strong>IV Methylprednisolone<br>(Solu-Medrol)</strong></td>
+        <td>Acute MS relapse</td>
+        <td>Hyperglycemia, insomnia, fluid retention, mood changes, GI upset</td>
+        <td>Addisonian crisis if abruptly stopped. Serious infections (masks fever).</td>
+        <td>NEVER stop abruptly. Shortens MS relapse — does NOT change long-term disease course. NOT for GBS.</td>
+      </tr>
+      <tr>
+        <td><strong>IVIG<br>(Gamunex, Privigen)</strong></td>
+        <td>GBS, MG crisis</td>
+        <td>Headache, flushing, fever, fatigue during infusion</td>
+        <td>Anaphylaxis in IgA-deficient patients. Aseptic meningitis post-infusion. DVT/stroke (hyperviscosity).</td>
+        <td>Check IgA levels before administration. Aseptic meningitis: severe headache 24–48 hr post = not infection.</td>
+      </tr>
+      <tr style="background:rgba(61,142,255,.02)">
+        <td><strong>Gabapentin / Pregabalin<br>(Neurontin / Lyrica)</strong></td>
+        <td>Neuropathic pain, seizures</td>
+        <td>Sedation, dizziness, peripheral edema, weight gain</td>
+        <td>Respiratory depression with opioids/benzos/alcohol (FDA BLACK BOX). Abuse potential.</td>
+        <td>BLACK BOX: fatal respiratory depression in combination with CNS depressants. Pregabalin = Schedule V.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ===================================================== SECTION 4: COMPARISON TABLES -->
+<div class="sec-hdr" style="color:var(--orange)">⚖️ Side-by-Side Comparison Tables</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="ct" style="color:var(--orange)">🔴 vs 🟡 Cholinergic Crisis vs Myasthenic Crisis — Both Cause Weakness + Respiratory Failure</div>
+  <div class="tw">
+    <table class="ct2">
+      <thead><tr><th>Feature</th><th style="color:#ff3d3d">🔴 Cholinergic Crisis (Too Much Pyridostigmine)</th><th style="color:#f5d020">🟡 Myasthenic Crisis (Too Little Drug / Disease Worsening)</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Cause</strong></td><td>Overdose of pyridostigmine (AChE inhibitor)</td><td>Insufficient treatment, infection, stress, triggering drugs</td></tr>
+        <tr><td><strong>Secretions</strong></td><td>SLUDGE — excessive salivation, lacrimation, sweating, diarrhea</td><td>DRY — no excessive secretions</td></tr>
+        <tr><td><strong>Heart rate</strong></td><td>BRADYCARDIA</td><td>Often TACHYCARDIA (compensatory)</td></tr>
+        <tr><td><strong>Pupils</strong></td><td>MIOSIS (pinpoint)</td><td>Normal or mydriasis</td></tr>
+        <tr><td><strong>Muscle</strong></td><td>Weakness + fasciculations (twitching)</td><td>Weakness without fasciculations</td></tr>
+        <tr><td><strong>Antidote</strong></td><td><strong>ATROPINE</strong> (muscarinic blocker)</td><td>Increase pyridostigmine; IVIG or plasmapheresis for crisis</td></tr>
+        <tr><td><strong>Priority</strong></td><td colspan="2" style="text-align:center;color:var(--red);font-weight:700">BOTH = Respiratory failure is priority. Airway and ventilatory support first.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="ct" style="color:var(--teal)">🆚 GBS vs Myasthenia Gravis — Both Cause Weakness + Respiratory Risk</div>
+  <div class="tw">
+    <table class="ct2">
+      <thead><tr><th>Feature</th><th style="color:var(--teal)">Guillain-Barré Syndrome</th><th style="color:var(--yellow)">Myasthenia Gravis</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Onset pattern</strong></td><td>ASCENDING symmetric (feet → up) after infection</td><td>FATIGABLE — worsens with repeated use, better with rest</td></tr>
+        <tr><td><strong>Reflexes</strong></td><td>ABSENT (LMN — peripheral nerve demyelination)</td><td>Normal to mildly decreased</td></tr>
+        <tr><td><strong>Progression</strong></td><td>Days–weeks, then recovery over months</td><td>Variable — waxes and wanes, flares with triggers</td></tr>
+        <tr><td><strong>Trigger</strong></td><td>Post-infectious (Campylobacter, EBV, CMV, COVID)</td><td>Autoimmune (anti-AChR antibodies); thymus often involved</td></tr>
+        <tr><td><strong>Treatment</strong></td><td>IVIG or Plasmapheresis. NOT steroids (no benefit).</td><td>Pyridostigmine (symptomatic) + steroids + IVIG/Plasma for crisis</td></tr>
+        <tr><td><strong>Classic CSF finding</strong></td><td>Elevated protein, NORMAL WBC (albuminocytologic dissociation)</td><td>Usually normal CSF</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="ct" style="color:var(--amber)">🆚 Spinal Shock vs Neurogenic Shock — Not the Same!</div>
+  <div class="tw">
+    <table class="ct2">
+      <thead><tr><th>Feature</th><th style="color:var(--teal)">Spinal Shock</th><th style="color:var(--orange)">Neurogenic Shock</th></tr></thead>
+      <tbody>
+        <tr><td><strong>What it is</strong></td><td>Temporary COMPLETE loss of all spinal cord functions below injury</td><td>DISTRIBUTIVE SHOCK from loss of sympathetic tone</td></tr>
+        <tr><td><strong>Blood pressure</strong></td><td>Variable (not the defining feature)</td><td>LOW — hypotension</td></tr>
+        <tr><td><strong>Heart rate</strong></td><td>Variable</td><td>BRADYCARDIA (no compensatory tachycardia — sympathetic lost)</td></tr>
+        <tr><td><strong>Skin</strong></td><td>Variable</td><td>WARM and FLUSHED below injury (vasodilation)</td></tr>
+        <tr><td><strong>Duration</strong></td><td>Hours to weeks — RESOLVES. Then true extent of injury assessed.</td><td>Ongoing — does NOT self-resolve. Requires vasopressors.</td></tr>
+        <tr><td><strong>Resolution marker</strong></td><td>Return of bulbocavernosus reflex</td><td>Sustained treatment with IV fluids, vasopressors, atropine</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="hl hl-y" style="margin-top:8px;font-size:12px">⭐ NCLEX Key: Neurogenic shock has BRADYCARDIA with hypotension (no compensatory tachycardia because sympathetic system is gone). This distinguishes it from hypovolemic shock (which has TACHYCARDIA).</div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="ct" style="color:var(--pink)">🆚 Parkinson's Disease vs Huntington's Disease</div>
+  <div class="tw">
+    <table class="ct2">
+      <thead><tr><th>Feature</th><th style="color:var(--violet)">Parkinson's Disease</th><th style="color:var(--pink)">Huntington's Disease</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Movement</strong></td><td>RESTING tremor, rigidity, bradykinesia (TRAP)</td><td>CHOREIFORM movements — involuntary writhing/dancing</td></tr>
+        <tr><td><strong>Genetics</strong></td><td>Mostly sporadic (some genetic forms)</td><td>AUTOSOMAL DOMINANT — 50% risk per child (100% penetrance)</td></tr>
+        <tr><td><strong>Onset</strong></td><td>Usually 60+ years old</td><td>Usually 30–50 years old</td></tr>
+        <tr><td><strong>Cognition</strong></td><td>Later cognitive changes; generally spared early</td><td>COGNITIVE DECLINE is part of the disease from early on</td></tr>
+        <tr><td><strong>Cause of death</strong></td><td>Aspiration pneumonia most common</td><td>ASPIRATION PNEUMONIA most common</td></tr>
+        <tr><td><strong>Neurotransmitter</strong></td><td>↓ Dopamine in substantia nigra</td><td>Loss of GABA neurons in striatum</td></tr>
+        <tr><td><strong>Treatment</strong></td><td>Levodopa/carbidopa — very effective</td><td>Symptom management only — no disease-modifying treatment</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ===================================================== SECTION 5: SEIZURE CARE -->
+<div class="sec-hdr" style="color:var(--red)">⚡ Seizure Management — NCLEX Critical Points</div>
+<div class="g2" style="margin-bottom:20px">
+  <div>
+    <div class="card">
+      <div class="ct" style="color:var(--red)">❌ NEVER Do These During a Seizure</div>
+      <div class="hl hl-r" style="font-size:12.5px;line-height:2">
+        ❌ Put ANYTHING in the mouth (tongue CANNOT be swallowed — objects cause trauma)<br>
+        ❌ RESTRAIN limb movements (causes fractures)<br>
+        ❌ Leave the patient alone<br>
+        ❌ Put patient face down (prone)<br>
+        ❌ Give oral medications during active seizure<br>
+        ❌ Forcibly hold the jaw closed
+      </div>
+    </div>
+  </div>
+  <div>
+    <div class="card">
+      <div class="ct" style="color:var(--green)">✅ ALWAYS Do These During a Seizure</div>
+      <div class="hl hl-g" style="font-size:12.5px;line-height:2">
+        ✅ Lower to floor safely — protect the head<br>
+        ✅ LATERAL position (recovery position) if possible<br>
+        ✅ TIME the seizure from start<br>
+        ✅ Clear the area of hard/dangerous objects<br>
+        ✅ Loosen clothing around neck<br>
+        ✅ Stay and call for help<br>
+        ✅ Provide O₂ after tonic phase<br>
+        ✅ >5 min = Status Epilepticus → RAPID RESPONSE
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="card" style="margin-bottom:14px">
+  <div class="ct" style="color:var(--orange)">🚨 Status Epilepticus Treatment Ladder</div>
+  <div style="display:flex;gap:0;align-items:stretch;flex-wrap:wrap">
+    <div style="flex:1;min-width:150px;padding:12px;background:var(--green-d);border:1px solid rgba(46,204,113,.25);border-radius:var(--r) 0 0 var(--r)">
+      <div style="font-size:10px;text-transform:uppercase;letter-spacing:.5px;color:var(--green);font-weight:700;margin-bottom:5px;font-family:'Rajdhani',sans-serif">1st Line</div>
+      <div style="font-size:12.5px;line-height:1.8">IV Lorazepam (if IV access)<br>IM Midazolam (if NO IV access)<br>Rectal Diazepam (Diastat)</div>
+      <div style="font-size:11px;color:var(--muted);margin-top:4px">Do NOT wait for IV — use IM midazolam immediately</div>
+    </div>
+    <div style="flex:1;min-width:150px;padding:12px;background:var(--orange-d);border:1px solid rgba(255,140,66,.25)">
+      <div style="font-size:10px;text-transform:uppercase;letter-spacing:.5px;color:var(--orange);font-weight:700;margin-bottom:5px;font-family:'Rajdhani',sans-serif">2nd Line</div>
+      <div style="font-size:12.5px;line-height:1.8">IV Fosphenytoin<br>IV Valproate<br>IV Levetiracetam</div>
+      <div style="font-size:11px;color:var(--muted);margin-top:4px">If first-line fails after appropriate dose</div>
+    </div>
+    <div style="flex:1;min-width:150px;padding:12px;background:var(--red-d);border:1px solid rgba(255,61,61,.25);border-radius:0 var(--r) var(--r) 0">
+      <div style="font-size:10px;text-transform:uppercase;letter-spacing:.5px;color:var(--red);font-weight:700;margin-bottom:5px;font-family:'Rajdhani',sans-serif">3rd Line (Refractory)</div>
+      <div style="font-size:12.5px;line-height:1.8">General anesthesia<br>Propofol infusion<br>Midazolam infusion<br>Intubation + ICU</div>
+    </div>
+  </div>
+  <div class="hl hl-y" style="margin-top:8px;font-size:12px">⭐ Check glucose IMMEDIATELY in any seizing patient — hypoglycemia is a reversible cause of seizures. Give dextrose if glucose <60 mg/dL.</div>
+</div>
+
+<!-- ===================================================== SECTION 6: IF YOU SEE THIS -->
+<div class="sec-hdr" style="color:var(--yellow)">🎯 "If You See This, Think This" — High-Yield Cards</div>
+<div class="al al-y" style="margin-bottom:14px">⭐ <span>These cards represent the most commonly tested neuro NCLEX recognition patterns. Know them cold.</span></div>
+
+<div id="ifthen-cards"></div>
+
+<!-- ===================================================== SECTION 7: HOB POSITIONS -->
+<div class="sec-hdr" style="color:var(--blue)">🛏️ Head of Bed (HOB) Position Quick Reference</div>
+<div class="cg" style="margin-bottom:20px">
+  <div class="card" style="border-top:3px solid var(--blue)">
+    <div class="ct" style="color:var(--blue)">↑ ICP (Elevated ICP)</div>
+    <div class="hl hl-b" style="font-size:13px;text-align:center;font-weight:700">HOB 30°</div>
+    <p style="font-size:12px;color:var(--muted);margin-top:6px">Promotes jugular venous drainage. Head and neck in MIDLINE. Do NOT rotate or flex neck.</p>
+  </div>
+  <div class="card" style="border-top:3px solid var(--red)">
+    <div class="ct" style="color:var(--red)">Ischemic Stroke (acute)</div>
+    <div class="hl hl-r" style="font-size:13px;text-align:center;font-weight:700">HOB FLAT (0°)</div>
+    <p style="font-size:12px;color:var(--muted);margin-top:6px">Maximizes cerebral perfusion pressure. Exception: if aspiration risk → raise slightly per MD order.</p>
+  </div>
+  <div class="card" style="border-top:3px solid var(--orange)">
+    <div class="ct" style="color:var(--orange)">Hemorrhagic Stroke / SAH</div>
+    <div class="hl hl-o" style="font-size:13px;text-align:center;font-weight:700">HOB 30°</div>
+    <p style="font-size:12px;color:var(--muted);margin-top:6px">Reduces ICP. Quiet environment. Dim lights. Minimize stimulation. No straining/Valsalva.</p>
+  </div>
+  <div class="card" style="border-top:3px solid var(--green)">
+    <div class="ct" style="color:var(--green)">Active Seizure</div>
+    <div class="hl hl-g" style="font-size:13px;text-align:center;font-weight:700">LATERAL (recovery)</div>
+    <p style="font-size:12px;color:var(--muted);margin-top:6px">Prevents aspiration. Lower to floor first. Protect head. Time the seizure.</p>
+  </div>
+  <div class="card" style="border-top:3px solid var(--teal)">
+    <div class="ct" style="color:var(--teal)">Meningitis / Encephalitis</div>
+    <div class="hl hl-t" style="font-size:13px;text-align:center;font-weight:700">HOB 30°</div>
+    <p style="font-size:12px;color:var(--muted);margin-top:6px">Reduces ICP risk. Dim lights (photophobia). Quiet room. Seizure precautions in place.</p>
+  </div>
+  <div class="card" style="border-top:3px solid var(--violet)">
+    <div class="ct" style="color:var(--violet)">Autonomic Dysreflexia (SCI)</div>
+    <div class="hl hl-v" style="font-size:13px;text-align:center;font-weight:700">SIT UPRIGHT (90°)</div>
+    <p style="font-size:12px;color:var(--muted);margin-top:6px">Orthostatic effect ↓ BP. FIRST action before medications. Then find and remove trigger.</p>
+  </div>
+</div>
+
+<!-- ===================================================== SECTION 8: TOP MIX-UPS -->
+<div class="sec-hdr" style="color:var(--red)">🚨 Most Common NCLEX Mix-Ups — Master These</div>
+<div style="margin-bottom:20px">
+
+  <div class="acc" style="margin-bottom:7px">
+    <div class="ah" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">
+      Mix-Up #1: Cholinergic crisis vs Myasthenic crisis — Both cause weakness and respiratory failure
+      <span class="aa">▼</span>
+    </div>
+    <div class="ab">
+      <strong>Key differentiator = SECRETIONS:</strong><br>
+      🟡 CHOLINERGIC = SLUDGE (Salivation, Lacrimation, Urination, Defecation/Diarrhea, GI cramping, Emesis) + bradycardia + pinpoint pupils. Occurs when pyridostigmine dose is TOO HIGH.<br>
+      🔴 MYASTHENIC = Weakness only, DRY (no SLUDGE), may have tachycardia. Occurs when disease worsens or drug is insufficient.<br><br>
+      <strong>Antidote for cholinergic crisis = ATROPINE.</strong><br>
+      BOTH require respiratory monitoring as priority. Airway management comes first regardless of which crisis it is.
+    </div>
+  </div>
+
+  <div class="acc" style="margin-bottom:7px">
+    <div class="ah" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">
+      Mix-Up #2: GBS is NOT treated with corticosteroids (unlike MS)
+      <span class="aa">▼</span>
+    </div>
+    <div class="ab">
+      This is one of the most tested distinctions:<br>
+      ✅ MS acute relapse → IV methylprednisolone (steroids work)<br>
+      🚫 GBS → Steroids are NOT effective and are NOT used. IVIG or plasmapheresis is the treatment.<br><br>
+      <strong>Memory:</strong> GBS is immune-mediated peripheral demyelination — the treatment is immunomodulation (IVIG/plasma exchange), not corticosteroid suppression. Multiple studies have confirmed steroids provide NO benefit in GBS.
+    </div>
+  </div>
+
+  <div class="acc" style="margin-bottom:7px">
+    <div class="ah" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">
+      Mix-Up #3: Bell's Palsy (CN VII) vs Stroke — The FOREHEAD Test
+      <span class="aa">▼</span>
+    </div>
+    <div class="ab">
+      <strong>Bell's Palsy (CN VII peripheral lesion):</strong> FOREHEAD IS AFFECTED — patient CANNOT raise the eyebrow on the affected side. Complete unilateral facial weakness (upper AND lower face).<br><br>
+      <strong>Stroke (UMN cortical lesion):</strong> FOREHEAD IS SPARED — patient CAN still raise the eyebrow. Only lower face droops (bilateral cortical representation protects forehead).<br><br>
+      <strong>Why this matters:</strong> Misidentifying Bell's as a stroke (or vice versa) leads to wrong emergency interventions. The forehead is the key distinguishing feature.<br><br>
+      <strong>Bell's priority nursing:</strong> EYE PROTECTION — cannot close eye → corneal injury risk → artificial tears + ointment + patch.
+    </div>
+  </div>
+
+  <div class="acc" style="margin-bottom:7px">
+    <div class="ah" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">
+      Mix-Up #4: Spinal shock vs Neurogenic shock — DIFFERENT conditions
+      <span class="aa">▼</span>
+    </div>
+    <div class="ab">
+      <strong>Spinal shock:</strong> Temporary COMPLETE loss of all cord functions below injury (flaccid, areflexia). This is NOT circulatory shock. It RESOLVES over hours to weeks. True extent of injury cannot be assessed until it resolves.<br><br>
+      <strong>Neurogenic shock:</strong> Circulatory (distributive) shock. Loss of sympathetic tone → vasodilation → hypotension + BRADYCARDIA + warm skin. Does NOT self-resolve. Requires IV fluids, vasopressors, atropine.<br><br>
+      <strong>NCLEX key:</strong> Neurogenic shock = bradycardia WITH hypotension. Hypovolemic shock = TACHYCARDIA with hypotension. This bradycardia distinction is the most important differentiator.
+    </div>
+  </div>
+
+  <div class="acc" style="margin-bottom:7px">
+    <div class="ah" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">
+      Mix-Up #5: Uhthoff's phenomenon is NOT a relapse — it is temporary
+      <span class="aa">▼</span>
+    </div>
+    <div class="ab">
+      <strong>Uhthoff's phenomenon:</strong> Heat exposure (hot tub, fever, exercise, hot weather) → temporarily slows conduction in already-demyelinated nerves → MS symptoms temporarily WORSEN. This is NOT a new lesion or a true relapse.<br><br>
+      <strong>Resolution:</strong> Symptoms return to baseline when body temperature normalizes (usually within minutes to hours of cooling).<br><br>
+      <strong>Teaching:</strong> Avoid overheating. Use cooling vests. Take cool showers. Fever management is important in MS patients.<br><br>
+      <strong>True MS relapse:</strong> New symptoms OR significant worsening lasting >24 hours in a normal-temperature environment, representing new demyelination.
+    </div>
+  </div>
+
+  <div class="acc" style="margin-bottom:7px">
+    <div class="ah" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">
+      Mix-Up #6: Decorticate vs Decerebrate — which is which?
+      <span class="aa">▼</span>
+    </div>
+    <div class="ab">
+      <strong>Decorticate (DE-CORE-ticate):</strong> Arms FLEX to the CORE (chest). Wrists flexed. Legs extended. Lesion above brainstem (cortical/subcortical).<br>
+      Memory: DE-CORE = arms go to the CORE (like hugging yourself).<br><br>
+      <strong>Decerebrate (DE-CEREBR-ate):</strong> Arms EXTEND outward and pronate (like a stiff board). Legs extended. Lesion at BRAINSTEM level (midbrain/upper pons). WORSE prognosis than decorticate.<br>
+      Memory: DECEREBR-ate = CEREBRUM disconnected = arms extend OUT.<br><br>
+      <strong>Clinical significance:</strong> Change FROM decorticate TO decerebrate posturing = worsening → notify MD immediately. Both require urgent notification.
+    </div>
+  </div>
+
+  <div class="acc" style="margin-bottom:7px">
+    <div class="ah" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">
+      Mix-Up #7: Dexamethasone for TBI — this is a CONTRAINDICATION
+      <span class="aa">▼</span>
+    </div>
+    <div class="ab">
+      <strong>Dexamethasone (Decadron) is CONTRAINDICATED in TBI.</strong> Multiple studies (including the CRASH trial) showed that corticosteroids INCREASE mortality in traumatic brain injury. This is the opposite of what students often assume.<br><br>
+      <strong>Dexamethasone IS used for:</strong> Vasogenic cerebral edema (around tumors), bacterial meningitis (with first antibiotic dose), spinal cord compression from metastatic disease.<br><br>
+      <strong>Memory hook:</strong> For tumors = YES dexamethasone. For trauma = NO dexamethasone (worsens outcomes).
+    </div>
+  </div>
+
+  <div class="acc" style="margin-bottom:7px">
+    <div class="ah" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">
+      Mix-Up #8: tPA timing — "Last known well" is NOT when symptoms were discovered
+      <span class="aa">▼</span>
+    </div>
+    <div class="ab">
+      <strong>The clock starts at LAST KNOWN WELL time</strong> — the last time the patient was confirmed to be neurologically normal.<br><br>
+      Example: A patient goes to bed feeling fine at 11 PM. At 7 AM their family finds them with facial drooping. The tPA window started at 11 PM — NOT at 7 AM when discovered. The 3–4.5 hour window may already be closed even though symptoms were just found.<br><br>
+      <strong>Clinical implication:</strong> "Wake-up strokes" (patient wakes up with symptoms) often cannot receive tPA because last known well was hours ago (bedtime). Advanced imaging (CT perfusion or MRI DWI) can sometimes guide treatment decision in wake-up strokes.
+    </div>
+  </div>
+
+  <div class="acc" style="margin-bottom:7px">
+    <div class="ah" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">
+      Mix-Up #9: Purple glove syndrome — IV phenytoin extravasation emergency
+      <span class="aa">▼</span>
+    </div>
+    <div class="ab">
+      <strong>Purple glove syndrome:</strong> Occurs when IV phenytoin extravasates (leaks outside the vein). Causes progressive purple/blue skin discoloration, tissue necrosis, compartment syndrome → can require fasciotomy or amputation.<br><br>
+      <strong>NCLEX action:</strong> STOP the infusion IMMEDIATELY. Remove IV catheter. Notify physician URGENTLY.<br><br>
+      <strong>Prevention:</strong> Use FOSPHENYTOIN (Cerebyx) instead — much safer IV formulation that can be given faster and through peripheral IVs more safely. Use large veins for phenytoin. Never give in D5W (precipitates).<br><br>
+      <strong>Remember:</strong> IV phenytoin maximum rate = 50 mg/min. Faster = cardiac arrest risk.
+    </div>
+  </div>
+
+  <div class="acc" style="margin-bottom:7px">
+    <div class="ah" onclick="this.classList.toggle('open');this.nextElementSibling.classList.toggle('open')">
+      Mix-Up #10: ALS cognition is PRESERVED — patient can participate in advance directives
+      <span class="aa">▼</span>
+    </div>
+    <div class="ab">
+      <strong>ALS (Amyotrophic Lateral Sclerosis):</strong> Motor neuron disease — progressive loss of voluntary muscle control. However, in CLASSIC ALS, COGNITION IS PRESERVED until late stages (unlike Huntington's disease or Alzheimer's).<br><br>
+      <strong>Clinical significance:</strong> ALS patients can and SHOULD participate in advance care planning WHILE they can still clearly communicate their wishes. This is the nursing priority — proactive, patient-directed conversations.<br><br>
+      <strong>FVC monitoring:</strong> When FVC drops below 50%, BiPAP discussion should occur. Advanced directives (DNI, vent choice, PEG tube) should be established well before respiratory crisis.<br><br>
+      <strong>Cause of death:</strong> Respiratory failure (most common). Aspiration pneumonia is also a major cause.
+    </div>
+  </div>
+</div>
+
+<!-- ===================================================== SECTION 9: SPINAL CORD LEVELS -->
+<div class="sec-hdr" style="color:var(--green)">🦴 Spinal Cord Level Quick Reference</div>
+<div class="cg" style="margin-bottom:20px">
+  <div class="card">
+    <div class="ct" style="color:var(--green)">Critical Levels</div>
+    <div class="hl hl-r"><strong>C1–C2:</strong> Phrenic nerve at risk → may need permanent ventilator</div>
+    <div class="hl hl-r"><strong>C3–C5:</strong> Diaphragm (phrenic nerve). "C3-4-5 keeps the diaphragm alive." Injury here = vent dependence</div>
+    <div class="hl hl-o"><strong>C6–C7:</strong> Partial arm/wrist function preserved. May have limited hand function.</div>
+    <div class="hl hl-y"><strong>T1–T5:</strong> Arm function intact. Intercostal muscles affected → breathing difficulty, cough weakness</div>
+    <div class="hl hl-g"><strong>T6 and above:</strong> AUTONOMIC DYSREFLEXIA RISK — injury at or above T6 disrupts sympathetic control</div>
+    <div class="hl hl-g"><strong>T10–L1:</strong> Lower extremity paralysis; bowel/bladder dysfunction; upper body/arms intact</div>
+    <div class="hl hl-b"><strong>S2–S4:</strong> Bowel and bladder control (if damaged → incontinence)</div>
+  </div>
+  <div class="card">
+    <div class="ct" style="color:var(--orange)">🚨 Autonomic Dysreflexia Step-by-Step</div>
+    <div class="hl hl-r" style="font-size:12.5px;margin-bottom:8px">Signs: Severe headache + BP >150 (often >200) + bradycardia + diaphoresis ABOVE injury + pallor BELOW injury + flushing + goosebumps</div>
+    <div class="hl hl-o" style="font-size:12.5px;line-height:2.2">
+      <strong>1️⃣ SIT PATIENT UPRIGHT IMMEDIATELY</strong> — orthostatic effect lowers BP<br>
+      <strong>2️⃣ Check Foley catheter FIRST</strong> — most common trigger (kinked, blocked)<br>
+      <strong>3️⃣ Check for fecal impaction</strong> — use anesthetic lubricant<br>
+      <strong>4️⃣ Check skin</strong> — tight clothing, pressure, ingrown toenail<br>
+      <strong>5️⃣ Monitor BP q2–5 min</strong><br>
+      <strong>6️⃣ Notify MD</strong> if BP unresolved → nifedipine or nitroglycerin
+    </div>
+  </div>
+</div>
+
+<!-- ===================================================== SECTION 10: SUMMARY TABLE -->
+<div class="sec-hdr" style="color:var(--cyan)">📊 Neuro Disease Summary — All-in-One Reference</div>
+<div class="tw" style="margin-bottom:20px">
+  <table class="ct2">
+    <thead>
+      <tr><th>Disease</th><th>Classic Pattern</th><th>Priority Assessment</th><th>Treatment Highlight</th><th>NCLEX Trap</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong style="color:var(--red)">Ischemic Stroke</strong></td><td>Sudden unilateral weakness/speech/vision. FAST positive.</td><td>Neurological status, last known well time, BP for tPA eligibility</td><td>tPA within 3–4.5 hrs. CT first. BP ≤185/110. HOB flat.</td><td>Clock = last known well, NOT when found</td></tr>
+      <tr><td><strong style="color:var(--red)">SAH</strong></td><td>"Worst headache of my life" + nausea + rapid LOC decline during activity</td><td>LOC, neuro checks, BP management, CT scan urgency</td><td>Nimodipine (prevents vasospasm). HOB 30°. Quiet room.</td><td>SAH is NOT migraines — thunderclap onset is key</td></tr>
+      <tr><td><strong style="color:var(--orange)">↑ICP</strong></td><td>Cushing's triad: ↑BP (wide PP) + ↓HR + irregular RR + altered LOC</td><td>Neurological checks q1–2h, ICP monitoring, pupil check</td><td>HOB 30°, head midline, mannitol, avoid Valsalva</td><td>Cushing's triad is LATE — act on early signs (LOC, pupils)</td></tr>
+      <tr><td><strong style="color:var(--orange)">Meningitis</strong></td><td>Fever + nuchal rigidity + photophobia + Kernig's/Brudzinski's</td><td>LOC, vital signs, petechial rash (meningococcemia)</td><td>Antibiotics within 1 hour. DROPLET precautions. Dexamethasone with first dose.</td><td>Don't delay antibiotics for LP</td></tr>
+      <tr><td><strong style="color:var(--violet)">Parkinson's</strong></td><td>TRAP: resting tremor, rigidity, bradykinesia, postural instability</td><td>Medication timing, falls risk, swallowing, aspiration</td><td>Levodopa ON TIME. Never haloperidol/metoclopramide.</td><td>Metoclopramide is absolutely contraindicated</td></tr>
+      <tr><td><strong style="color:var(--pink)">MS</strong></td><td>Young adult, relapsing-remitting, multiple CNS locations/times</td><td>Bladder function, fatigue, vision, gait, respiratory (advanced)</td><td>IV methylprednisolone for relapse. DMTs to prevent relapses.</td><td>Uhthoff's = NOT a relapse. Natalizumab = check JC antibody.</td></tr>
+      <tr><td><strong style="color:var(--teal)">GBS</strong></td><td>Ascending symmetric weakness post-infection, absent reflexes</td><td>RESPIRATORY FUNCTION — tidal volume, NIF, full sentences</td><td>IVIG or Plasmapheresis. NOT steroids. Respiratory support.</td><td>Steroids NOT used in GBS (unlike MS)</td></tr>
+      <tr><td><strong style="color:var(--yellow)">Myasthenia Gravis</strong></td><td>Fatigable weakness, ptosis worsening through day</td><td>Respiratory, swallowing, cholinergic vs myasthenic crisis distinction</td><td>Pyridostigmine 30–60 min before meals. IVIG/Plasma for crisis.</td><td>Cholinergic crisis = SLUDGE. Myasthenic = dry. Both = respiratory priority.</td></tr>
+      <tr><td><strong style="color:var(--green)">SCI (T6 above)</strong></td><td>Autonomic dysreflexia: ↑↑BP + bradycardia + diaphoresis above injury</td><td>BP monitoring, Foley patency, bowel status</td><td>Sit upright FIRST. Identify/remove trigger. BP medications if needed.</td><td>Sit up BEFORE giving antihypertensives</td></tr>
+      <tr><td><strong style="color:var(--red)">Status Epilepticus</strong></td><td>Seizure >5 min OR 2+ seizures without consciousness recovery</td><td>Airway, SpO₂, glucose check, IV access, seizure duration</td><td>IM midazolam if no IV. IV lorazepam if IV. Then fosphenytoin. Check glucose.</td><td>IM midazolam if no IV — do NOT wait for IV access</td></tr>
+      <tr><td><strong style="color:var(--amber)">Huntington's</strong></td><td>Choreiform movements + psychiatric changes + cognitive decline, AD inheritance</td><td>Swallowing (aspiration risk), falls, psychiatric symptoms, suicide risk</td><td>Symptom management. Genetic counseling for family. No cure.</td><td>50% risk per child (autosomal dominant). Cognition declines (unlike Parkinson's early).</td></tr>
+      <tr><td><strong style="color:var(--blue)">ALS</strong></td><td>Progressive motor weakness, fasciculations, mixed UMN/LMN, cognition preserved</td><td>FVC, swallowing, advance directives discussions</td><td>Riluzole (modest benefit). Advance care planning is priority nursing action.</td><td>Cognition preserved → patient participates in decision-making</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ===================================================== SECTION 11: FINAL REMINDERS -->
+<div class="sec-hdr" style="color:var(--pink)">🌟 Final Exam-Day Reminders</div>
+<div class="cg" style="margin-bottom:20px">
+  <div class="card" style="border:1px solid rgba(245,208,32,.4);background:var(--yellow-d)">
+    <div class="ct" style="color:var(--yellow)">⭐ Top 5 Priority Rules</div>
+    <div style="font-size:12.5px;line-height:2.2;color:#fef9c3">
+      1️⃣ Respiratory = ALWAYS #1 priority in GBS and MG<br>
+      2️⃣ Sit upright FIRST in autonomic dysreflexia<br>
+      3️⃣ NEVER put anything in the mouth during a seizure<br>
+      4️⃣ Give Parkinson's meds ON TIME — never late<br>
+      5️⃣ CT BEFORE tPA — always exclude hemorrhage first
+    </div>
+  </div>
+  <div class="card" style="border:1px solid rgba(34,211,238,.3)">
+    <div class="ct" style="color:var(--cyan)">🔑 "What drug is CONTRAINDICATED?"</div>
+    <div class="hl hl-r" style="font-size:12.5px;line-height:2">
+      🚫 Haloperidol/Metoclopramide → Parkinson's (block dopamine)<br>
+      🚫 Steroids → GBS (no benefit)<br>
+      🚫 Dexamethasone → TBI (increases mortality)<br>
+      🚫 Aspirin → children with fever (Reye's syndrome)<br>
+      🚫 Abrupt stop → baclofen/levodopa (withdrawal crisis)
+    </div>
+  </div>
+  <div class="card" style="border:1px solid rgba(46,204,113,.3)">
+    <div class="ct" style="color:var(--green)">✅ "What does the nurse do FIRST?"</div>
+    <div class="hl hl-g" style="font-size:12.5px;line-height:2">
+      Seizure → lower to floor, protect head<br>
+      Autonomic dysreflexia → SIT UPRIGHT<br>
+      ↑ICP concern → HOB 30°, head midline<br>
+      Purple glove (phenytoin) → STOP infusion<br>
+      Stroke symptoms → Time last known well, CT STAT
+    </div>
+  </div>
+</div>
+
+<div class="al al-g" style="margin-bottom:10px">🎓 <span><strong>You've completed all three parts of the Nervous System NCLEX Mastery Lab.</strong> Parts 2A, 2B, and 2C together give you medications, symptom matching, 20 case scenarios, 13 memory mnemonics, 35-question quiz, and this complete rapid review. Go get that NCLEX!</span></div>
+
+</main>
+
+<script>
+function tAcc(h){h.classList.toggle('open');h.nextElementSibling.classList.toggle('open');}
+
+// Build If-Then Cards
+const ifthenData=[
+  {if:'Patient with Parkinson\'s disease needs an antiemetic for nausea',then:'Use prochlorperazine CAUTIOUSLY, or ondansetron — NEVER metoclopramide (Reglan) or haloperidol — both block dopamine and catastrophically worsen PD symptoms'},
+  {if:'SCI patient above T6 with sudden severe headache and BP 210/120',then:'AUTONOMIC DYSREFLEXIA — Sit upright immediately, check Foley for obstruction (most common trigger), identify and remove noxious stimulus, monitor BP'},
+  {if:'"Worst headache of my life" during physical exertion — sudden onset',then:'SUBARACHNOID HEMORRHAGE until proven otherwise — CT head STAT, minimize stimulation, HOB 30°, IV access, NPO'},
+  {if:'Young woman with relapsing episodes of vision loss, fatigue, bladder urgency',then:'MULTIPLE SCLEROSIS — disseminated in space and time. MRI shows periventricular white matter plaques.'},
+  {if:'Ascending weakness starting in feet after Campylobacter gastroenteritis',then:'GUILLAIN-BARRÉ SYNDROME — Monitor respiratory function as priority. IVIG or plasmapheresis. NOT steroids.'},
+  {if:'Ptosis worsening throughout the afternoon, difficulty chewing dinner',then:'MYASTHENIA GRAVIS — fatigable weakness. Give pyridostigmine 30–60 min before meals. Check respiratory function.'},
+  {if:'Widening pulse pressure + bradycardia + Cheyne-Stokes respirations + declining GCS',then:'CUSHING\'S TRIAD = Transtentorial herniation imminent — call rapid response, mannitol, emergency neurosurgery'},
+  {if:'Resting pill-rolling tremor that decreases when patient reaches for an object',then:'PARKINSON\'S DISEASE — resting tremor (KEY: decreases with intentional movement, unlike essential tremor)'},
+  {if:'Post-ictal patient with unilateral arm weakness not present before the seizure',then:'TODD\'S PARALYSIS — temporary focal weakness after focal seizure. Monitor; usually resolves within 24 hours. If it does NOT resolve → evaluate for stroke.'},
+  {if:'Fever + nuchal rigidity + non-blanching petechial rash in a college student',then:'BACTERIAL MENINGITIS with meningococcemia — EMERGENCY. Droplet precautions, antibiotics within 1 hour, blood cultures first (30 seconds), then antibiotics immediately'},
+  {if:'MS patient reports symptoms are much worse after using the hot tub',then:'UHTHOFF\'S PHENOMENON — NOT a relapse. Symptoms improve with cooling. Teach: avoid heat, use cooling vest, cool showers'},
+  {if:'Type 2 diabetic with burning/tingling in both feet, monofilament testing abnormal',then:'DIABETIC PERIPHERAL NEUROPATHY — daily foot inspection, proper footwear, no barefoot walking, test water temp with elbow, no hot soaks'},
+  {if:'IV phenytoin infusion site developing blue-purple discoloration and swelling',then:'PURPLE GLOVE SYNDROME (extravasation) — STOP infusion IMMEDIATELY, remove IV, notify physician urgently → limb ischemia risk → may need fasciotomy'},
+  {if:'Patient on intrathecal baclofen pump has fever, hypertension, and muscle rigidity after pump alarm',then:'BACLOFEN WITHDRAWAL from pump failure — life-threatening emergency mimicking NMS. Immediate MD notification, IV baclofen or oral loading'},
+  {if:'Seizure lasting more than 5 minutes, no IV access available',then:'STATUS EPILEPTICUS — give IM midazolam immediately (do NOT wait for IV access). IM midazolam = same or better efficacy than IV lorazepam when given promptly'},
+  {if:'Patient with eye that cannot close, cannot raise eyebrow on affected side',then:'BELL\'S PALSY (CN VII peripheral) — PRIORITY = Eye protection. Artificial tears, lubricating ointment, eye patch at night. Teach to manually close eye periodically.'},
+  {if:'Natalizumab patient has positive JC antibody index 3.8',then:'HIGH PML RISK — withhold infusion, notify physician immediately. Risk-benefit discussion required. Do NOT administer without MD evaluation of risk.'},
+  {if:'ALS patient with FVC at 46% and intact cognition asks about future care',then:'INITIATE ADVANCE DIRECTIVE DISCUSSION NOW — patient is cognitively intact and can clearly communicate wishes. This is the optimal time before respiratory crisis. Nursing priority = advocate for patient-directed care.'},
+];
+
+document.getElementById('ifthen-cards').innerHTML=ifthenData.map(card=>`
+  <div class="ifthen">
+    <div class="if-part">
+      <div class="if-lbl">If you see...</div>
+      ${card.if}
+    </div>
+    <div class="then-part">
+      <div class="then-lbl">Think / Do...</div>
+      ${card.then}
+    </div>
+  </div>`).join('');
+</script>
+</body>
+</html>
